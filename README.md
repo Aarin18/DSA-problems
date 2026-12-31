@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Aarin18/DSA-problems/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/Aarin18/DSA-problems/tree/master/0443-string-compression) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Aarin18/DSA-problems/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0876-middle-of-the-linked-list](https://github.com/Aarin18/DSA-problems/tree/master/0876-middle-of-the-linked-list) |
 | [0962-maximum-width-ramp](https://github.com/Aarin18/DSA-problems/tree/master/0962-maximum-width-ramp) |
 | [0977-squares-of-a-sorted-array](https://github.com/Aarin18/DSA-problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/Aarin18/DSA-problems/tree/master/1768-merge-strings-alternately) |
@@ -365,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0203-remove-linked-list-elements](https://github.com/Aarin18/DSA-problems/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Aarin18/DSA-problems/tree/master/0206-reverse-linked-list) |
 | [0707-design-linked-list](https://github.com/Aarin18/DSA-problems/tree/master/0707-design-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/Aarin18/DSA-problems/tree/master/0876-middle-of-the-linked-list) |
 ## Backtracking
 |  |
 | ------- |
